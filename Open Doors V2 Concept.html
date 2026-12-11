@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open Doors — A home shouldn't take years</title>
+<meta name="description" content="Open Doors is a neighbour-led campaign for fair, fast and humane access to housing support. Feel the wait, find help, add your name.">
+<meta name="theme-color" content="#0d0d0d">
+<meta property="og:title" content="Open Doors — A home shouldn't take years">
+<meta property="og:description" content="Feel the wait. Find help. Add your name.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffd60a'/%3E%3Cpath d='M12 31V12a8 8 0 0 1 16 0v19z' fill='%230d0d0d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>.rv,.split .i{opacity:1!important;transform:none!important}.pre{display:none!important}</style></noscript>
+<style>
+:root{
+  --ink:#0d0d0d;--ink2:#181818;--y:#ffd60a;--y2:#ffe45c;--cream:#f4efe4;--cream2:#ebe4d3;--paper:#fff;
+  --mut-d:rgba(244,239,228,.7);--mut-l:rgba(13,13,13,.68);
+  --line-d:rgba(255,255,255,.18);--line-l:rgba(13,13,13,.18);
+  --r:22px;--g:clamp(18px,4.4vw,56px);--hh:68px;
+  --head:"Bricolage Grotesque","Arial Narrow Bold",system-ui,"Segoe UI",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 8px);-webkit-text-size-adjust:100%}
+html.rm{scroll-behavior:auto}
+body{font-family:var(--body);background:var(--ink);color:var(--cream);line-height:1.55;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased;--focus:var(--ink)}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.dark,.hdr,.menu,dialog{--focus:var(--y)}
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 var(--g)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:fixed;left:12px;top:-60px;z-index:2000;background:var(--y);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:12px}
+h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.03em;line-height:.98}
+h2{font-size:clamp(34px,6.4vw,92px)}
+h3{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.1}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.kicker::before{content:"";width:26px;height:3px;background:currentColor;border-radius:2px}
+.lead{font-size:clamp(17px,1.6vw,21px);max-width:56ch}
+.hl{background:var(--y);color:var(--ink);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+section{position:relative}
+.sec{padding:clamp(72px,11vw,150px) 0}
+.dark{background:var(--ink);color:var(--cream)}
+.light{background:var(--cream);color:var(--ink);--focus:var(--ink)}
+.yellow{background:var(--y);color:var(--ink);--focus:var(--ink)}
+.dark .mut{color:var(--mut-d)}.light .mut,.yellow .mut{color:var(--mut-l)}
+.head{display:grid;gap:18px;margin-bottom:clamp(28px,5vw,64px)}
+.head .lead{margin-top:4px}
+
+/* buttons */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;border:2px solid var(--ink);background:var(--y);color:var(--ink);font-weight:700;text-decoration:none;font-size:16px;transition:background .2s,color .2s,transform .2s var(--ease),box-shadow .2s;will-change:transform}
+.btn:hover{background:var(--ink);color:var(--y);box-shadow:0 8px 0 -2px rgba(0,0,0,.25)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.light .btn.ghost:hover,.yellow .btn.ghost:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn.dk{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn.dk:hover{background:var(--cream);color:var(--ink)}
+.dark .btn:not(.ghost):hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.btn.sm{min-height:42px;padding:9px 18px;font-size:14.5px}
+.btn.block{width:100%}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* progress + header */
+.prog{position:fixed;left:0;top:0;right:0;height:4px;background:var(--y);transform:scaleX(0);transform-origin:0 50%;z-index:1200}
+.hdr{position:fixed;top:0;left:0;right:0;z-index:1100;height:var(--hh);background:rgba(13,13,13,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--cream);border-bottom:1px solid var(--line-d);transition:transform .4s var(--ease)}
+.hdr.hide{transform:translateY(-100%)}
+.hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{display:block;font-family:var(--head);font-size:20px;line-height:1;letter-spacing:-.02em}
+.logo small{display:block;white-space:nowrap;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-top:3px;opacity:.8}
+.nav{display:none;gap:4px;align-items:center}
+.nav a{text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;transition:background .2s}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.hdr-r{display:flex;align-items:center;gap:8px}
+.kbd{display:none;align-items:center;gap:8px;border:1px solid var(--line-d);border-radius:999px;padding:8px 12px;font-size:13px;color:var(--mut-d)}
+.kbd kbd{font-family:var(--body);font-size:11px;border:1px solid var(--line-d);border-radius:5px;padding:1px 5px}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-d);display:grid;place-items:center}
+.icon-btn svg{width:20px;height:20px}
+
+/* preloader */
+.pre{position:fixed;inset:0;z-index:3000;pointer-events:none}
+.pre .door{position:absolute;top:0;bottom:0;width:50.5%;background:var(--y);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.pre .door.l{left:0;border-right:2px solid var(--ink)}
+.pre .door.r{right:0;background:var(--ink2);color:var(--y)}
+.pre.go .door.l{transform:translateX(-101%)}
+.pre.go .door.r{transform:translateX(101%)}
+.pre .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--head);font-weight:800;font-size:clamp(40px,10vw,120px);letter-spacing:-.04em;color:var(--ink);white-space:nowrap;transition:opacity .3s}
+.pre.go .pl{opacity:0}
+
+/* cursor */
+.cur{position:fixed;left:0;top:0;width:0;height:0;z-index:2500;pointer-events:none;opacity:0;transition:opacity .3s}
+.cur.on{opacity:1}
+.cur::before{content:"";position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--y);border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.65);transition:transform .25s var(--ease),background .25s}
+.cur.big::before{transform:scale(1.7);background:rgba(255,214,10,.28)}
+.cur[data-t]:not([data-t=""])::before{background:var(--y);transform:scale(2.5)}
+.cur::after{content:attr(data-t);position:absolute;width:90px;margin-left:-45px;margin-top:-8px;text-align:center;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:calc(var(--hh) + 36px) 0 54px}
+#dots{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 20% 100%,rgba(13,13,13,.85),transparent 60%);pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;gap:34px;align-items:end}
+.hero h1{font-size:clamp(46px,8.2vw,124px);line-height:.92;letter-spacing:-.045em;max-width:11ch}
+.hero .lead{margin:22px 0 26px;color:var(--mut-d);max-width:48ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line-d);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:rgba(13,13,13,.5);backdrop-filter:blur(6px)}
+.live{width:10px;height:10px;border-radius:50%;background:var(--y);box-shadow:0 0 0 0 rgba(255,214,10,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,214,10,0)}100%{box-shadow:0 0 0 0 rgba(255,214,10,0)}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.scrollcue{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-d);display:inline-flex;gap:8px;align-items:center}
+.scrollcue i{width:1px;height:28px;background:var(--y);animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.door-scene{perspective:1200px;width:min(46vw,210px);justify-self:start;transition:transform .2s}
+.dframe{position:relative;aspect-ratio:3/5;border:6px solid var(--y);border-radius:999px 999px 6px 6px;overflow:hidden;background:radial-gradient(70% 55% at 50% 75%,#fff7b8 0%,var(--y) 45%,#8a6d00 100%);box-shadow:0 0 90px rgba(255,214,10,.28)}
+.dleaf{position:absolute;inset:0;background:linear-gradient(90deg,#1d1d1d,#101010);border-right:3px solid #000;transform-origin:left center;transform:rotateY(0);transition:transform 1.9s var(--ease) .15s;border-radius:999px 0 0 0}
+.opened .dleaf{transform:rotateY(-72deg)}
+.dleaf i{position:absolute;right:14%;top:54%;width:11px;height:11px;border-radius:50%;background:var(--y)}
+.dleaf::before{content:"";position:absolute;inset:14% 18% 40% 18%;border:2px solid rgba(255,255,255,.08);border-radius:999px 999px 4px 4px}
+.dframe .step{position:absolute;left:0;right:0;bottom:0;height:7%;background:rgba(0,0,0,.35)}
+
+/* marquee */
+.marq{background:var(--y);color:var(--ink);overflow:hidden;border-block:3px solid var(--ink);padding:18px 0;white-space:nowrap;user-select:none}
+.marq .tr{display:inline-flex;will-change:transform}
+.marq span{font-family:var(--head);font-weight:800;font-size:clamp(28px,5vw,64px);letter-spacing:-.03em;padding:0 clamp(18px,3vw,40px);display:inline-flex;align-items:center;gap:clamp(18px,3vw,40px)}
+.marq span::after{content:"";width:.5em;height:.5em;background:var(--ink);border-radius:999px 999px 0 0;flex:none}
+
+/* journey */
+.journey{height:620vh;background:var(--ink)}
+.jsticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto 1fr;padding-top:var(--hh)}
+.jright{order:-1;height:34svh;position:relative;min-height:0}
+.jsvg{position:absolute;left:var(--g);right:var(--g);top:8px;bottom:0;width:calc(100% - var(--g)*2);height:calc(100% - 8px)}
+.jleft{padding:6px var(--g) 74px;position:relative;display:flex;flex-direction:column;min-height:0}
+.jleft h2{font-size:clamp(26px,6vw,64px);margin-bottom:10px}
+.days{display:flex;align-items:baseline;gap:12px;margin:2px 0 8px}
+.days b{font-family:var(--head);font-weight:800;font-size:clamp(64px,17vw,190px);line-height:.8;letter-spacing:-.05em;color:var(--y);font-variant-numeric:tabular-nums}
+.days small{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--mut-d)}
+.jsteps{position:relative;flex:1;min-height:130px;max-width:560px}
+.jstep{position:absolute;inset:0 auto auto 0;opacity:0;transform:translateY(18px);transition:opacity .45s,transform .45s var(--ease);pointer-events:none}
+.jstep.on{opacity:1;transform:none;pointer-events:auto}
+.jstep .n{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--y);margin-bottom:6px}
+.jstep h3{font-size:clamp(22px,3.6vw,40px);margin-bottom:6px}
+.jstep p{color:var(--mut-d);font-size:clamp(15px,1.5vw,18px)}
+.jstep .btn{margin-top:14px}
+.jdots{position:absolute;left:var(--g);bottom:calc(22px + env(safe-area-inset-bottom));display:flex;gap:8px}
+.jdots i{width:26px;height:4px;border-radius:2px;background:var(--line-d);transition:background .3s,width .3s}
+.jdots i.on{background:var(--y);width:44px}
+.jskip{position:absolute;right:var(--g);bottom:calc(14px + env(safe-area-inset-bottom));font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line-d);border-radius:999px;padding:8px 14px}
+.jskip:hover{background:var(--cream);color:var(--ink)}
+#jpath{fill:none;stroke:var(--y);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+#jtrack{fill:none;stroke:rgba(255,255,255,.14);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2 14}
+.jnode{fill:var(--ink);stroke:rgba(255,255,255,.35);stroke-width:4;transition:fill .3s,stroke .3s,r .3s}
+.jnode.lit{fill:var(--y);stroke:var(--y)}
+#jdot{fill:#fff;filter:drop-shadow(0 0 10px rgba(255,214,10,.9))}
+.jdoor{fill:none;stroke:rgba(255,255,255,.4);stroke-width:5}
+html.rm .journey{height:auto}
+html.rm .jsticky{position:static;height:auto;display:block;padding:calc(var(--hh) + 40px) 0 60px}
+html.rm .jright,html.rm .jdots,html.rm .jskip,html.rm .days{display:none}
+html.rm .jsteps{max-width:none}
+html.rm .jstep{position:static;opacity:1;transform:none;margin-bottom:28px}
+
+/* recognise */
+.rec{display:grid;gap:clamp(28px,5vw,70px)}
+.cards{display:grid;gap:12px}
+.rcard{display:flex;gap:16px;align-items:flex-start;text-align:left;background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:18px 18px;font-weight:600;font-size:17px;line-height:1.35;transition:transform .25s var(--ease),background .2s,box-shadow .2s}
+.rcard:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 10px 0 -4px rgba(13,13,13,.18)}
+.rcard .bx{flex:none;width:30px;height:30px;border-radius:9px;border:2px solid var(--ink);display:grid;place-items:center;background:#fff;transition:background .2s}
+.rcard .bx svg{width:18px;height:18px;opacity:0;transform:scale(.4);transition:.25s var(--ease)}
+.rcard[aria-pressed=true]{background:var(--y)}
+.rcard[aria-pressed=true] .bx{background:var(--ink);color:var(--y)}
+.rcard[aria-pressed=true] .bx svg{opacity:1;transform:none}
+.ringbox{display:flex;gap:22px;align-items:center;margin-top:30px;background:var(--ink);color:var(--cream);border-radius:var(--r);padding:22px}
+.ring{position:relative;width:128px;height:128px;flex:none}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .bg{fill:none;stroke:rgba(255,255,255,.16);stroke-width:10}
+.ring .fg{fill:none;stroke:var(--y);stroke-width:10;stroke-linecap:round;stroke-dasharray:326.7;stroke-dashoffset:326.7;transition:stroke-dashoffset .6s var(--ease)}
+.ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2px;font-family:var(--head);font-size:44px;font-weight:800;letter-spacing:-.04em}
+.ring b small{font-size:18px;opacity:.6}
+.rmsg{font-family:var(--head);font-weight:800;font-size:clamp(20px,2.4vw,28px);line-height:1.1;margin-bottom:14px;letter-spacing:-.02em}
+
+/* finder */
+.finder{display:grid;gap:clamp(24px,5vw,70px)}
+.wiz{background:var(--paper);border:3px solid var(--ink);border-radius:26px;padding:clamp(20px,3vw,36px);box-shadow:10px 10px 0 var(--ink)}
+.wsteps{display:flex;gap:6px;margin-bottom:22px}
+.wsteps i{flex:1;height:6px;border-radius:3px;background:var(--cream2);transition:background .3s}
+.wsteps i.on{background:var(--ink)}
+.wq{font-family:var(--head);font-weight:800;font-size:clamp(24px,3.2vw,38px);line-height:1.05;letter-spacing:-.03em;margin-bottom:18px}
+.wopts{display:grid;gap:10px}
+.wopt{text-align:left;border:2px solid var(--ink);border-radius:14px;padding:15px 18px;font-weight:600;background:#fff;display:flex;justify-content:space-between;gap:10px;align-items:center;transition:background .15s,transform .2s var(--ease)}
+.wopt:hover{background:var(--y);transform:translateX(4px)}
+.wopt::after{content:"→";font-weight:800}
+.wback{margin-top:16px;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.wres h3{font-size:clamp(26px,3.4vw,40px);margin-bottom:6px}
+.wres ol{margin:18px 0 22px;list-style:none;counter-reset:s;display:grid;gap:10px}
+.wres li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--cream);border-radius:14px;padding:14px 16px}
+.wres li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--y);font-weight:800;display:grid;place-items:center;font-size:14px}
+.wres .row{display:flex;flex-wrap:wrap;gap:10px}
+.fine{font-size:12.5px;opacity:.7;margin-top:14px}
+
+/* numbers */
+.stats{display:grid;gap:clamp(30px,4vw,60px)}
+.stat{border-top:2px solid var(--y);padding-top:18px}
+.stat .v{font-family:var(--head);font-weight:800;font-size:clamp(64px,8.6vw,132px);line-height:.9;padding-bottom:.08em;letter-spacing:-.05em;color:var(--y);font-variant-numeric:tabular-nums}
+.stat p{margin-top:12px;font-size:18px;max-width:30ch}
+.stat small{display:block;margin-top:8px;color:var(--mut-d);font-size:12.5px}
+.chart{margin-top:clamp(40px,6vw,80px);border:2px solid var(--line-d);border-radius:var(--r);padding:clamp(18px,3vw,36px)}
+.chart h3{margin-bottom:4px}
+.bars{display:flex;align-items:flex-end;gap:clamp(8px,2vw,24px);height:260px;margin-top:26px;border-bottom:2px solid var(--line-d)}
+.cbar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.cbar i{display:block;width:100%;background:var(--y);border-radius:10px 10px 0 0;height:0;transition:height 1.1s var(--ease);position:relative}
+.cbar i b{position:absolute;top:-26px;left:0;right:0;text-align:center;font-size:14px;font-weight:700;color:var(--cream)}
+.cbar.last i{background:#fff}
+.bl{display:flex;gap:clamp(8px,2vw,24px);margin-top:10px}
+.bl span{flex:1;text-align:center;font-size:13px;color:var(--mut-d)}
+
+/* map */
+.mapwrap{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:640px}
+.tile{position:relative;overflow:hidden;aspect-ratio:1;background:var(--paper);border:2px solid var(--ink);border-radius:18px;text-align:left;padding:12px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s var(--ease)}
+.tile:hover{transform:translateY(-4px) rotate(-1deg)}
+.tile .fill{position:absolute;left:0;right:0;bottom:0;background:var(--y);height:0;transition:height 1s var(--ease);z-index:0}
+.tile>*:not(.fill){position:relative;z-index:1}
+.tile b{font-family:var(--head);font-weight:800;font-size:clamp(15px,2.6vw,26px);line-height:1;letter-spacing:-.03em}
+.tile small{font-weight:700;font-size:12px}
+.tile[aria-pressed=true]{background:var(--ink);color:var(--cream);transform:translateY(-4px)}
+.tile[aria-pressed=true] .fill{background:var(--y)}
+.tile[aria-pressed=true] b,.tile[aria-pressed=true] small{color:var(--ink);mix-blend-mode:normal}
+.tile[aria-pressed=true] b{background:var(--cream);padding:0 6px;border-radius:6px;align-self:flex-start}
+.rpanel{background:var(--ink);color:var(--cream);border-radius:26px;padding:clamp(22px,3vw,40px);position:sticky;top:calc(var(--hh) + 16px)}
+.rpanel h3{font-size:clamp(30px,4vw,52px);color:var(--y);margin-bottom:8px}
+.rpanel .mut{color:var(--mut-d)}
+.rpanel dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:20px 0 26px}
+.rpanel dt{color:var(--mut-d);font-size:14px}
+.rpanel dd{font-weight:700}
+
+/* stories */
+.strhead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:56px;height:56px;border-radius:50%;border:2px solid var(--cream);display:grid;place-items:center;transition:background .2s,color .2s}
+.arrows button:hover{background:var(--y);color:var(--ink);border-color:var(--y)}
+.arrows svg{width:22px;height:22px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--g) 30px;margin:0 calc(var(--g) * -1);scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.story{flex:0 0 min(86vw,480px);scroll-snap-align:start;background:var(--ink2);border:2px solid var(--line-d);border-radius:var(--r);padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:22px;justify-content:space-between;min-height:380px;user-select:none}
+.story:nth-child(even){background:var(--y);color:var(--ink);border-color:var(--y)}
+.story .yrs{font-family:var(--head);font-weight:800;font-size:clamp(64px,9vw,110px);line-height:.8;letter-spacing:-.05em}
+.story .yrs small{font-size:14px;letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:8px}
+.story blockquote{font-family:var(--head);font-weight:700;font-size:clamp(21px,2.3vw,29px);line-height:1.12;letter-spacing:-.02em}
+.who{display:flex;gap:12px;align-items:center;font-size:14px}
+.who i{width:44px;height:44px;border-radius:50%;background:var(--y);color:var(--ink);display:grid;place-items:center;font-style:normal;font-weight:800}
+.story:nth-child(even) .who i{background:var(--ink);color:var(--y)}
+.who span{opacity:.75;display:block;font-size:13px}
+
+/* news */
+.ngrid{display:grid;gap:22px}
+.ncard{display:block;text-decoration:none;perspective:900px}
+.ncard .ni{transition:transform .25s var(--ease);transform-style:preserve-3d}
+.nart{aspect-ratio:4/3;border-radius:var(--r);border:2px solid var(--ink);position:relative;overflow:hidden;margin-bottom:14px}
+.nart svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{display:inline-block;background:var(--ink);color:var(--y);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.ncard h3{font-size:clamp(22px,2.4vw,30px)}
+.ncard:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:3px}
+.ncard .meta{font-size:13px;margin-top:8px;color:var(--mut-l)}
+
+/* appeal */
+.appeal{display:grid;gap:clamp(28px,5vw,70px);align-items:start}
+.dem{display:grid;gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.dem details{border-bottom:2px solid var(--ink)}
+.dem summary{list-style:none;cursor:pointer;display:flex;gap:18px;align-items:center;padding:20px 0;font-family:var(--head);font-weight:800;font-size:clamp(21px,2.5vw,32px);line-height:1.05;letter-spacing:-.03em}
+.dem summary::-webkit-details-marker{display:none}
+.dem summary b{font-size:clamp(34px,4vw,52px);min-width:1.1em}
+.dem summary::after{content:"+";margin-left:auto;font-size:34px;font-weight:700;transition:transform .3s var(--ease)}
+.dem details[open] summary::after{transform:rotate(45deg)}
+.dem p{padding:0 0 22px calc(clamp(34px,4vw,52px) + 18px + .1em);max-width:56ch}
+.sign{background:var(--paper);border:3px solid var(--ink);border-radius:26px;padding:clamp(20px,3vw,36px);box-shadow:10px 10px 0 var(--ink);position:sticky;top:calc(var(--hh) + 16px)}
+.sign h3{font-size:clamp(28px,3.4vw,42px)}
+.count{display:flex;align-items:baseline;gap:10px;margin:12px 0 6px;flex-wrap:wrap}
+.count b{font-family:var(--head);font-weight:800;font-size:clamp(46px,6vw,72px);letter-spacing:-.04em;line-height:.9;font-variant-numeric:tabular-nums}
+.meter{position:relative;height:18px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);margin:10px 0 32px}
+.meter i{position:absolute;left:0;top:0;bottom:0;background:var(--y);border-radius:999px;width:0;transition:width 1.4s var(--ease)}
+.meter s{position:absolute;top:-4px;width:2px;height:26px;background:var(--ink);text-decoration:none}
+.meter s span{position:absolute;top:28px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;white-space:nowrap}
+.fld{margin-top:14px}
+.fld label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld input,.fld select{width:100%;min-height:52px;padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}
+.fld input:focus,.fld select:focus{outline:3px solid var(--y);outline-offset:0;box-shadow:0 0 0 2px var(--ink)}
+.fld .err{display:none;color:#b00020;font-size:13px;font-weight:600;margin-top:4px}
+.fld.bad input,.fld.bad select{border-color:#b00020}.fld.bad .err{display:block}
+.chk{display:flex;gap:10px;font-size:13.5px;margin:16px 0;align-items:flex-start;color:var(--ink)}
+.chk input{width:22px;height:22px;accent-color:var(--ink);flex:none;margin-top:1px}
+.done{display:none}
+.signed .done{display:block}.signed .sform{display:none}
+.card-prev{border:2px solid var(--ink);border-radius:14px;width:100%;height:auto;aspect-ratio:4/5;margin:14px 0}
+
+/* help */
+.hgrid{display:grid;gap:14px}
+.hc{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:6px}
+.hc h3{margin-bottom:2px}
+.hc .tel{font-family:var(--head);font-weight:800;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.04em;text-decoration:none;margin:12px 0 2px;display:block}
+.hc .tel:hover{background:var(--y)}
+.hc .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+
+/* footer */
+footer{background:var(--ink);color:var(--cream);padding-top:clamp(60px,9vw,120px);overflow:hidden}
+.wm{display:inline-block;font-family:var(--head);font-weight:800;font-size:12vw;line-height:.82;letter-spacing:-.05em;color:var(--y);white-space:nowrap;padding-bottom:.08em}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;padding:clamp(34px,5vw,60px) 0}
+.fgrid>*{min-width:0}
+.fgrid h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut-d);margin-bottom:12px}
+.fgrid ul{list-style:none}.fgrid li{margin:8px 0}
+.fgrid a{text-decoration:none}.fgrid a:hover{text-decoration:underline}
+.nl{display:flex;gap:8px;margin-top:10px}
+.nl input{flex:1;min-width:0;min-height:50px;padding:10px 18px;border-radius:999px;border:2px solid var(--cream);background:transparent}
+.nl input::placeholder{color:var(--mut-d)}
+.legal{border-top:1px solid var(--line-d);padding:18px 0 34px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;font-size:13px;color:var(--mut-d)}
+.legal button,.legal a{text-decoration:underline;text-underline-offset:3px}
+
+/* menu */
+.menu{position:fixed;inset:0;z-index:1500;background:var(--ink);color:var(--cream);transform:translateX(100%);transition:transform .5s cubic-bezier(.76,0,.24,1);visibility:hidden;overflow-y:auto;display:flex;flex-direction:column}
+.menu.open{transform:none;visibility:visible}
+.menu .bar{height:var(--hh);padding:0 var(--g);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line-d);flex:none}
+.menu nav{padding:0 var(--g);flex:1}
+.menu nav a{display:flex;justify-content:space-between;align-items:center;font-family:var(--head);font-weight:800;font-size:clamp(30px,8vw,64px);letter-spacing:-.04em;text-transform:uppercase;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line-d);line-height:1}
+.menu nav a span{font-family:var(--body);font-size:13px;color:var(--y);letter-spacing:.1em}
+.menu nav a:hover{color:var(--y)}
+.menu .after{padding:22px var(--g) calc(30px + env(safe-area-inset-bottom));flex:none}
+
+/* palette */
+dialog{margin:12vh auto auto;border:2px solid var(--y);border-radius:20px;background:var(--ink);color:var(--cream);width:min(640px,92vw);padding:0;overflow:hidden}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+.pin{width:100%;border:0;background:transparent;padding:20px 22px;font-size:19px;border-bottom:1px solid var(--line-d);outline:none}
+.pl-list{list-style:none;max-height:50vh;overflow:auto;padding:8px}
+.pl-list li{padding:12px 14px;border-radius:12px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.pl-list li small{color:var(--mut-d);font-weight:500}
+.pl-list li[aria-selected=true]{background:var(--y);color:var(--ink)}
+.pl-list li[aria-selected=true] small{color:var(--ink)}
+.pfoot{padding:10px 18px;font-size:12px;color:var(--mut-d);border-top:1px solid var(--line-d)}
+
+/* toast + confetti */
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,40px);opacity:0;background:var(--y);color:var(--ink);border:2px solid var(--ink);font-weight:700;padding:12px 20px;border-radius:999px;z-index:2800;transition:.35s var(--ease);pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#conf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2700}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.js .split .i{display:inline-block;transform:translateY(112%);transition:transform .9s var(--ease);transition-delay:calc(var(--i)*55ms)}
+.js .split.in .i{transform:none}
+html.rm .rv,html.rm .split .i{opacity:1!important;transform:none!important;transition:none!important}
+
+@media(min-width:760px){
+  .rec{grid-template-columns:1fr 1fr;align-items:start}
+  .cards{position:sticky;top:calc(var(--hh) + 16px)}
+  .finder{grid-template-columns:.9fr 1.1fr;align-items:center}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .mapwrap{grid-template-columns:1.1fr .9fr}
+  .ngrid{grid-template-columns:repeat(3,1fr)}
+  .appeal{grid-template-columns:1.1fr .9fr}
+  .hgrid{grid-template-columns:repeat(3,1fr)}
+  .fgrid{grid-template-columns:1.6fr 1fr 1fr 1.6fr}
+  .hero-in{grid-template-columns:1.5fr .6fr}
+  .door-scene{justify-self:end;width:min(24vw,300px);margin-bottom:10px}
+  .jsticky{grid-template-columns:1.05fr .95fr;grid-template-rows:1fr;padding-top:calc(var(--hh) + 24px)}
+  .jright{order:0;height:100%}
+  .jsvg{left:0;right:var(--g);width:calc(100% - var(--g));top:0;bottom:48px;height:calc(100% - 48px)}
+  .jleft{padding:0 0 84px var(--g)}
+  .nav{display:flex}
+  .kbd{display:flex}
+}
+@media(min-width:1000px){.nav a{padding:8px 14px}#openMenu{display:none}}
+@media(max-width:519px){.logo small{display:none}.hdr .btn.sm{padding:8px 14px}}
+@media(max-width:759px){.hero{padding-bottom:40px}.bars{height:200px}.story{min-height:340px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="conf" aria-hidden="true"></canvas>
+
+<!-- Preloader -->
+<div class="pre" id="pre" aria-hidden="true"><div class="door l"></div><div class="door r"></div><div class="pl">Open Doors</div></div>
+
+<!-- Header -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Open Doors, home" data-cur="">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffd60a"/><path d="M12 31V12a8 8 0 0 1 16 0v19z" fill="#0d0d0d"/><circle cx="24" cy="22" r="1.8" fill="#ffd60a"/></svg>
+      <span><b>Open Doors</b><small>Fair housing campaign</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#journey">The wait</a><a href="#finder">Find help</a><a href="#numbers">Numbers</a><a href="#regions">Regions</a><a href="#stories">Stories</a><a href="#news">News</a>
+    </nav>
+    <div class="hdr-r">
+      <button class="kbd" id="openPal" aria-label="Open command menu (Control or Command K)">Search <kbd>Ctrl K</kbd></button>
+      <a class="btn sm mag" href="#sign" data-cur="Sign">Sign now</a>
+      <button class="icon-btn" id="openMenu" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero dark" id="top" aria-labelledby="h1">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker rv">Open Doors · Fair housing campaign</p>
+      <h1 id="h1" class="split">A home shouldn't take <span class="hl">years.</span></h1>
+      <p class="lead rv" style="--d:3">Families asking for housing support are left in a maze of forms, delays and silence. We're neighbours who decided to open the door ourselves.</p>
+      <div class="cta rv" style="--d:4">
+        <a class="btn mag" href="#sign" data-cur="Sign">Add your name</a>
+        <a class="btn ghost mag" href="#journey" data-cur="Scroll">Feel the wait ↓</a>
+      </div>
+      <div class="hero-meta rv" style="--d:5">
+        <span class="pill"><i class="live"></i><b data-count="3214" id="heroCount">0</b> signatures so far</span>
+        <span class="scrollcue"><i></i>Scroll</span>
+      </div>
+    </div>
+    <div class="door-scene" id="door" aria-hidden="true">
+      <div class="dframe"><div class="dleaf"><i></i></div><div class="step"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true"><div class="tr" id="mq">
+  <span>Fair</span><span>Fast</span><span>Humane</span><span>Heard</span><span>Home</span>
+  <span>Fair</span><span>Fast</span><span>Humane</span><span>Heard</span><span>Home</span>
+  <span>Fair</span><span>Fast</span><span>Humane</span><span>Heard</span><span>Home</span>
+  <span>Fair</span><span>Fast</span><span>Humane</span><span>Heard</span><span>Home</span>
+</div></div>
+
+<!-- JOURNEY -->
+<section class="journey dark" id="journey" aria-labelledby="jh">
+  <div class="jsticky">
+    <div class="jright" aria-hidden="true">
+      <svg class="jsvg" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid meet">
+        <path id="jtrack" d="M50 40 H320 C370 40 370 120 320 120 H80 C30 120 30 200 80 200 H320 C370 200 370 280 320 280 H80 C30 280 30 360 80 360 H320 C370 360 370 440 320 440 H110"/>
+        <path id="jpath"  d="M50 40 H320 C370 40 370 120 320 120 H80 C30 120 30 200 80 200 H320 C370 200 370 280 320 280 H80 C30 280 30 360 80 360 H320 C370 360 370 440 320 440 H110"/>
+        <g id="jnodes"></g>
+        <path class="jdoor" d="M60 540 V490 a30 30 0 0 1 60 0 V540 Z"/>
+        <circle id="jdot" r="11" cx="50" cy="40"/>
+      </svg>
+    </div>
+    <div class="jleft">
+      <p class="kicker">The wait, in real time</p>
+      <h2 id="jh">Scroll to feel it.</h2>
+      <div class="days" aria-live="off"><b id="days">0</b><small>days<br>waiting</small></div>
+      <div class="jsteps" id="jsteps">
+        <article class="jstep on"><p class="n">Day 0 · Step 1</p><h3>You ask for help.</h3><p>A family contacts the local office about a housing need that can't wait. They are told a caseworker will be in touch.</p></article>
+        <article class="jstep"><p class="n">Day 14 · Step 2</p><h3>The case is triaged.</h3><p>Someone decides how urgent it is. Sometimes that takes days. Sometimes weeks. Nobody calls back.</p></article>
+        <article class="jstep"><p class="n">Day 60 · Step 3</p><h3>A decision arrives.</h3><p>A letter, written in language no one speaks. The answer is "not yet", or "no", or it isn't clear at all.</p></article>
+        <article class="jstep"><p class="n">Day 150 · Step 4</p><h3>You chase for answers.</h3><p>Another form. Another office. Your story told for the fifth time, to someone who hasn't read the file.</p></article>
+        <article class="jstep"><p class="n">Day 290 · Step 5</p><h3>You can appeal. If you know how.</h3><p>The deadline is short and the rights are buried in a PDF. Most families never find them.</p></article>
+        <article class="jstep"><p class="n">Day 412 · Step 6</p><h3>Still waiting.</h3><p>More than a year. A family is still without a stable home, and the door is still closed.</p><a class="btn" href="#recognise" data-cur="Next">Does this sound like you?</a></article>
+      </div>
+      <div class="jdots" id="jdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+      <a class="jskip" href="#recognise">Skip ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNISE -->
+<section class="sec light" id="recognise" aria-labelledby="rh">
+  <div class="wrap rec">
+    <div>
+      <p class="kicker rv">Check yourself</p>
+      <h2 id="rh" class="split">Do you recognise this?</h2>
+      <p class="lead rv" style="margin-top:20px">Tap what you've lived through. Nothing is saved, and nobody sees your answers. You will immediately see how common this is.</p>
+      <div class="ringbox rv" aria-live="polite">
+        <div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="ringfg" cx="60" cy="60" r="52"/></svg><b><span id="rn">0</span><small>/6</small></b></div>
+        <div><p class="rmsg" id="rmsg">Tap what you recognise.</p><a class="btn mag" href="#finder" data-cur="Go">Get my plan →</a></div>
+      </div>
+    </div>
+    <div class="cards" id="rcards">
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>I asked for help and got a rejection, or never got an answer at all.</button>
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>My file moved between offices and nothing changed.</button>
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>I was told to start over after months of waiting.</button>
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>I had to tell my story to a new caseworker every time.</button>
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>A review of my case was promised but never finished.</button>
+      <button class="rcard" aria-pressed="false"><span class="bx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>My family stayed in temporary housing far longer than promised.</button>
+    </div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="sec yellow" id="finder" aria-labelledby="fh">
+  <div class="wrap finder">
+    <div>
+      <p class="kicker rv">Help finder</p>
+      <h2 id="fh" class="split">Three questions. One plan.</h2>
+      <p class="lead rv" style="margin-top:20px">Answer honestly and get a short, practical action plan you can copy and use today. Everything happens in your browser. Nothing is sent or stored.</p>
+    </div>
+    <div class="wiz rv" id="wiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="sec dark" id="numbers" aria-labelledby="nh">
+  <div class="wrap">
+    <div class="head"><p class="kicker rv">The numbers</p><h2 id="nh" class="split">The system, in figures.</h2><p class="lead mut rv">Placeholder statistics for the demo. Every real number needs a source and a date before launch.</p></div>
+    <div class="stats">
+      <div class="stat rv"><div class="v" data-count="1250">0</div><p>families waiting more than a year for a decision.</p><small>Source: placeholder, 2026</small></div>
+      <div class="stat rv" style="--d:1"><div class="v"><span data-count="2">0</span>×</div><p>more formal complaints than five years ago.</p><small>Source: placeholder, 2026</small></div>
+      <div class="stat rv" style="--d:2"><div class="v"><span data-count="87">0</span>%</div><p>of parents say they were never asked what they need.</p><small>Source: placeholder survey, 2026</small></div>
+    </div>
+    <div class="chart rv">
+      <h3>Complaints per year</h3>
+      <p class="mut small" style="font-size:14px">Placeholder data, in hundreds.</p>
+      <div class="bars" id="bars" role="img" aria-label="Bar chart: complaints rose from 320 in 2021 to 1,250 in 2026.">
+        <div class="cbar" data-v="320"><i><b>320</b></i></div><div class="cbar" data-v="410"><i><b>410</b></i></div><div class="cbar" data-v="560"><i><b>560</b></i></div>
+        <div class="cbar" data-v="780"><i><b>780</b></i></div><div class="cbar" data-v="1020"><i><b>1,020</b></i></div><div class="cbar last" data-v="1250"><i><b>1,250</b></i></div>
+      </div>
+      <div class="bl" aria-hidden="true"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REGIONS -->
+<section class="sec light" id="regions" aria-labelledby="gh">
+  <div class="wrap">
+    <div class="head"><p class="kicker rv">Near you</p><h2 id="gh" class="split">You are not alone. Find your neighbours.</h2></div>
+    <div class="mapwrap">
+      <div class="tiles" id="tiles" role="group" aria-label="Choose a region"></div>
+      <div class="rpanel rv" id="rpanel" aria-live="polite">
+        <h3 id="rname">Central</h3>
+        <p class="mut">Every region has a local group that meets, helps each other and plans actions.</p>
+        <dl><dt>Neighbours</dt><dd id="rmem">—</dd><dt>Next meeting</dt><dd id="rmeet">—</dd><dt>Format</dt><dd id="rfmt">—</dd></dl>
+        <a class="btn mag" href="#sign" id="rjoin" data-cur="Join">Join this group →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="sec dark" id="stories" aria-labelledby="sh">
+  <div class="wrap">
+    <div class="head strhead"><div><p class="kicker rv">Stories</p><h2 id="sh" class="split">In their own words.</h2></div>
+      <div class="arrows"><button id="sPrev" aria-label="Previous story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button id="sNext" aria-label="Next story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="Stories, scroll sideways">
+      <article class="story"><div class="yrs">12<small>years waiting</small></div><blockquote>“I have been fighting for my family's home for twelve years. We keep being sent back to the start.”</blockquote><div class="who"><i>SP</i><div><b>Sample Person</b><span>Parent · Central (placeholder)</span></div></div></article>
+      <article class="story"><div class="yrs">3<small>caseworkers</small></div><blockquote>“Every new person asked me the same questions. By then I could recite my own trauma.”</blockquote><div class="who"><i>AB</i><div><b>Alex B.</b><span>Parent · North (placeholder)</span></div></div></article>
+      <article class="story"><div class="yrs">9<small>months, no reply</small></div><blockquote>“I wrote four letters. The fifth I sent to the ombudsman. That got an answer in two weeks.”</blockquote><div class="who"><i>CD</i><div><b>Chris D.</b><span>Parent · East (placeholder)</span></div></div></article>
+      <article class="story"><div class="yrs">1<small>hotel room, 5 of us</small></div><blockquote>“Temporary was supposed to mean weeks. My kids did their homework on the bed for a year.”</blockquote><div class="who"><i>EF</i><div><b>Emi F.</b><span>Parent · South West (placeholder)</span></div></div></article>
+      <article class="story"><div class="yrs">0<small>answers</small></div><blockquote>“Nobody was unkind. Nobody was responsible either. That was the worst part.”</blockquote><div class="who"><i>GH</i><div><b>Gray H.</b><span>Grandparent · West (placeholder)</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="sec light" id="news" aria-labelledby="wh">
+  <div class="wrap">
+    <div class="head"><p class="kicker rv">News and research</p><h2 id="wh" class="split">What's new.</h2></div>
+    <div class="ngrid">
+      <a class="ncard rv" href="#"><div class="ni"><div class="nart" style="background:var(--y)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#0d0d0d"><rect x="40" y="170" width="60" height="130"/><rect x="110" y="120" width="70" height="180"/><rect x="190" y="150" width="50" height="150"/><rect x="250" y="80" width="80" height="220"/><rect x="340" y="140" width="40" height="160"/></g></svg></div><span class="tag">Research</span><h3>Families have too little influence over their own case</h3><p class="meta">Sample Institute · December 2026</p></div></a>
+      <a class="ncard rv" style="--d:1" href="#"><div class="ni"><div class="nart" style="background:var(--ink)"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#ffd60a" stroke-width="8"><circle cx="200" cy="150" r="30"/><circle cx="200" cy="150" r="70" opacity=".7"/><circle cx="200" cy="150" r="110" opacity=".45"/><circle cx="200" cy="150" r="150" opacity=".25"/></g></svg></div><span class="tag">Figures</span><h3>Complaints to the appeals panel more than doubled</h3><p class="meta">Sample Statistics Office · May 2026</p></div></a>
+      <a class="ncard rv" style="--d:2" href="#"><div class="ni"><div class="nart" style="background:#fff"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M110 270V120a90 90 0 0 1 180 0v150z" fill="#0d0d0d"/><path d="M135 270V125a65 65 0 0 1 130 0v145z" fill="#ffd60a"/><circle cx="240" cy="190" r="8" fill="#0d0d0d"/></svg></div><span class="tag">Explainer</span><h3>Who has the duty of care for your family?</h3><p class="meta">Editorial Team · November 2026</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- APPEAL -->
+<section class="sec yellow" id="sign" aria-labelledby="ph">
+  <div class="wrap appeal">
+    <div>
+      <p class="kicker rv">The appeal to Parliament</p>
+      <h2 id="ph" class="split">Five demands. One signature.</h2>
+      <div class="dem rv">
+        <details open><summary><b>1</b>Fulfil the duty of care</summary><p>Every family receives the care they are entitled to, without years of delay. Clear deadlines, enforced.</p></details>
+        <details><summary><b>2</b>Help the parent, not the paperwork</summary><p>An independent person stands next to the family from day one and stays until the case is closed.</p></details>
+        <details><summary><b>3</b>Fair investigation, right to be heard</summary><p>Parents see the report beforehand and get a real chance to respond before decisions are made.</p></details>
+        <details><summary><b>4</b>Complaints that make a difference</summary><p>One point of contact, one fast decision, visible consequences when the system fails.</p></details>
+        <details><summary><b>5</b>Acknowledge and repair</summary><p>Families who were wronged receive recognition, an apology and practical support.</p></details>
+      </div>
+    </div>
+    <div class="sign rv" id="signbox">
+      <div class="sform">
+        <h3>Add your name</h3>
+        <div class="count"><b id="sigN">3,214</b><span>signatures · goal 5,000</span></div>
+        <div class="meter" aria-hidden="true"><i id="meter"></i><s style="left:20%"><span>1,000</span></s><s style="left:50%"><span>2,500</span></s><s style="left:calc(100% - 2px)"><span style="transform:translateX(-100%)">5,000</span></s></div>
+        <form id="sf" novalidate>
+          <div class="fld"><label for="sn">First and last name</label><input id="sn" autocomplete="name"><p class="err">Please enter your name.</p></div>
+          <div class="fld"><label for="se">Email address</label><input id="se" type="email" autocomplete="email" inputmode="email"><p class="err">Please enter a valid email.</p></div>
+          <div class="fld"><label for="sr">Region</label><select id="sr"><option value="">Choose your region</option></select><p class="err">Please choose a region.</p></div>
+          <label class="chk"><input type="checkbox" id="sc"><span>I agree that my first name and region may be shown with my signature, and that Open Doors may email me campaign updates. <span style="opacity:.7">(Demo: nothing is sent.)</span></span></label>
+          <p class="err" id="cerr" style="display:none;color:#b00020;font-weight:600;font-size:13px;margin:-8px 0 10px">Please tick the box to continue.</p>
+          <button class="btn dk block mag" type="submit" data-cur="Sign">I sign the appeal</button>
+        </form>
+      </div>
+      <div class="done" aria-live="polite">
+        <h3>Thank you, <span id="dname"></span>.</h3>
+        <p class="mut" style="margin-top:6px">You are signature <b id="dnum"></b>. Now ask three people to join you.</p>
+        <canvas class="card-prev" id="card" width="1080" height="1350" role="img" aria-label="Your share image"></canvas>
+        <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn dk" id="dl">Download image</button><a class="btn" id="wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn ghost" id="cp">Copy link</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HELP -->
+<section class="sec light" id="help" aria-labelledby="hh">
+  <div class="wrap">
+    <div class="head"><p class="kicker rv">Need help right now?</p><h2 id="hh" class="split">Talk to a real person.</h2></div>
+    <div class="hgrid">
+      <div class="hc rv"><h3>Confidential advice line</h3><p class="mut">Free, private advice for parents and young people.</p><a class="tel" href="tel:0000000000">000 000 0000</a><p class="mut" style="font-size:13px">Placeholder number. Replace before launch.</p><div class="row"><button class="btn sm ghost" data-copy="000 000 0000">Copy number</button></div></div>
+      <div class="hc rv" style="--d:1"><h3>Legal aid desk</h3><p class="mut">Find a lawyer, learn your rights, get letters checked.</p><a class="tel" href="tel:0000000001">000 000 0001</a><p class="mut" style="font-size:13px">Placeholder number. Replace before launch.</p><div class="row"><button class="btn sm ghost" data-copy="000 000 0001">Copy number</button></div></div>
+      <div class="hc rv" style="--d:2"><h3>Children's ombudsman</h3><p class="mut">Report a problem and get independent support.</p><a class="tel" href="tel:0000000002">000 000 0002</a><p class="mut" style="font-size:13px">Weekdays 9:00–17:00 (placeholder)</p><div class="row"><button class="btn sm ghost" data-copy="000 000 0002">Copy number</button></div></div>
+    </div>
+    <p class="mut fine" style="margin-top:22px">In danger? Call your local emergency number right away.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div style="overflow:hidden"><span class="wm" id="wm" aria-hidden="true">OPEN DOORS</span></div>
+    <div class="fgrid">
+      <div><p class="mut" style="max-width:34ch">Neighbours standing up for a fair, fast and humane system. Sample footer text.</p></div>
+      <div><h4>Take part</h4><ul><li><a href="#sign">Sign the appeal</a></li><li><a href="#regions">Join a group</a></li><li><a href="#stories">Read stories</a></li></ul></div>
+      <div><h4>Learn</h4><ul><li><a href="#journey">The wait</a></li><li><a href="#finder">Help finder</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#news">News</a></li></ul></div>
+      <div><h4>Stay informed</h4>
+        <form class="nl" id="nl" novalidate><input type="email" placeholder="Your email" aria-label="Email address" required><button class="btn sm" type="submit">Subscribe</button></form>
+        <p class="mut" style="font-size:13px;margin-top:12px">Need help now? Advice line: 000 000 0000.</p></div>
+    </div>
+    <div class="legal"><span>© 2026 Open Doors · sample brand, placeholder content</span><span><button id="rmBtn" aria-pressed="false">Reduce motion: off</button> · <a href="#top">Back to top ↑</a></span></div>
+  </div>
+</footer>
+
+<!-- Menu -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="bar"><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffd60a"/><path d="M12 31V12a8 8 0 0 1 16 0v19z" fill="#0d0d0d"/><circle cx="24" cy="22" r="1.8" fill="#ffd60a"/></svg><span><b>Open Doors</b><small>Fair housing campaign</small></span></a><button class="btn ghost sm" id="closeMenu">Close</button></div>
+  <nav aria-label="Menu"><a href="#journey">The wait <span>01</span></a><a href="#recognise">Recognise <span>02</span></a><a href="#finder">Find help <span>03</span></a><a href="#numbers">Numbers <span>04</span></a><a href="#regions">Regions <span>05</span></a><a href="#stories">Stories <span>06</span></a><a href="#news">News <span>07</span></a><a href="#sign">Sign <span>08</span></a></nav>
+  <div class="after"><a class="btn block" href="#sign">Add your name →</a><p class="mut" style="margin-top:16px;font-size:14px">Need help now? Advice line 000 000 0000. In danger, call your local emergency number.</p></div>
+</div>
+
+<!-- Command palette -->
+<dialog id="pal" aria-label="Command menu">
+  <input class="pin" id="pin" placeholder="Type a command or section…" aria-label="Search commands" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="plist">
+  <ul class="pl-list" id="plist" role="listbox"></ul>
+  <div class="pfoot">↑ ↓ to move · Enter to go · Esc to close</div>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var html=document.documentElement;
+function safe(fn,name){try{fn()}catch(e){if(window.console)console.error('[init '+name+']',e)}}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function sstore(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches||store('od-rm')==='1';
+function setRM(b,persist){rm=b;html.classList.toggle('rm',b);var btn=$('#rmBtn');if(btn){btn.setAttribute('aria-pressed',b);btn.textContent='Reduce motion: '+(b?'on':'off')}if(persist)store('od-rm',b?'1':'0')}
+setRM(rm,false);
+var fmt=function(n){return Math.round(n).toLocaleString('en-GB')};
+var toastT;function toast(t){var el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){el.classList.remove('show')},2200)}
+function go(sel){var el=$(sel);if(!el)return;el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}
+
+/* ---------- preloader ---------- */
+var started=false;
+function start(){if(started)return;started=true;html.classList.add('ready');safe(reveals,'reveals');setTimeout(function(){var d=$('#door');if(d)d.classList.add('opened')},250)}
+safe(function(){
+  var pre=$('#pre');
+  if(rm||sstore('od-seen')==='1'){pre.remove();start();return}
+  sstore('od-seen','1');
+  setTimeout(function(){pre.classList.add('go')},650);
+  setTimeout(function(){pre.remove();start()},1750);
+},'pre');
+setTimeout(start,3200);
+
+/* ---------- reveals + split words ---------- */
+function splitWords(el){
+  var i=0;var nodes=Array.prototype.slice.call(el.childNodes);el.textContent='';
+  nodes.forEach(function(n){
+    if(n.nodeType===3){
+      n.textContent.split(/(\s+)/).forEach(function(t){
+        if(!t)return;
+        if(/^\s+$/.test(t)){el.appendChild(document.createTextNode(' '));return}
+        var w=document.createElement('span');w.className='w';var s=document.createElement('span');s.className='i';s.style.setProperty('--i',i++);s.textContent=t;w.appendChild(s);el.appendChild(w);
+      });
+    }else{
+      var w=document.createElement('span');w.className='w';var s=document.createElement('span');s.className='i';s.style.setProperty('--i',i++);s.appendChild(n);w.appendChild(s);el.appendChild(w);
+    }
+  });
+}
+function count(el,to,dur){
+  if(rm){el.textContent=fmt(to);return}
+  var t0=null;function step(t){if(t0===null)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=fmt(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+  requestAnimationFrame(step);
+}
+function reveals(){
+  $$('.split').forEach(splitWords);
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -8% 0px'});
+  $$('.rv,.split').forEach(function(el){io.observe(el)});
+  var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target,+e.target.dataset.count,1500);co.unobserve(e.target)}})},{threshold:.4});
+  $$('[data-count]').forEach(function(el){co.observe(el)});
+  var bo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var bars=$$('.cbar',e.target);var max=1300;bars.forEach(function(b,k){setTimeout(function(){b.firstElementChild.style.height=(+b.dataset.v/max*100)+'%'},rm?0:k*110)});bo.unobserve(e.target)}})},{threshold:.3});
+  var bx=$('#bars');if(bx)bo.observe(bx);
+  var mo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$('#meter').style.width=(cur/5000*100)+'%';mo.disconnect()}})},{threshold:.3});
+  var mt=$('#meter');if(mt)mo.observe(mt);
+  var to=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$$('.fill').forEach(function(f){f.style.height=f.dataset.h+'%'});to.disconnect()}})},{threshold:.2});
+  var tl=$('#tiles');if(tl)to.observe(tl);
+}
+
+/* ---------- menu ---------- */
+var menu=$('#menu'),openB=$('#openMenu'),menuOpen=false;
+function setMenu(o){menuOpen=o;menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o);openB.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o){setTimeout(function(){$('#closeMenu').focus()},50)}else{openB.focus()}}
+openB.addEventListener('click',function(){setMenu(true)});
+$('#closeMenu').addEventListener('click',function(){setMenu(false)});
+$$('#menu a').forEach(function(a){a.addEventListener('click',function(){menuOpen=false;menu.classList.remove('open');menu.setAttribute('aria-hidden','true');document.body.style.overflow=''})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menuOpen)setMenu(false)});
+
+/* ---------- scroll: progress, header, journey ---------- */
+var bar=$('#prog'),hdr=$('#hdr'),lastY=0,tick=false;
+var J=$('#journey'),JS=$$('.jstep'),jpath=$('#jpath'),jdot=$('#jdot'),jdots=$$('#jdots i'),dayEl=$('#days'),nodes=[],PL=0,marks=[0,14,60,150,290,412],lastOn=-1;
+safe(function(){
+  PL=jpath.getTotalLength();jpath.style.strokeDasharray=PL;jpath.style.strokeDashoffset=PL;
+  var g=$('#jnodes');
+  for(var i=0;i<6;i++){var pt=jpath.getPointAtLength(PL*i/5);var c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('class','jnode');c.setAttribute('r',i===0?11:14);c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y);g.appendChild(c);nodes.push(c)}
+},'journey-init');
+function journey(){
+  if(rm||!J)return;
+  var r=J.getBoundingClientRect(),total=J.offsetHeight-innerHeight;
+  var p=Math.min(1,Math.max(0,-r.top/total));
+  jpath.style.strokeDashoffset=PL*(1-p);
+  var pt=jpath.getPointAtLength(PL*p);jdot.setAttribute('cx',pt.x);jdot.setAttribute('cy',pt.y);
+  var i=p*5,k=Math.min(4,Math.floor(i));
+  dayEl.textContent=Math.round(marks[k]+(marks[k+1]-marks[k])*(i-k));
+  var on=Math.min(5,Math.floor(i+.15));
+  if(on!==lastOn){lastOn=on;JS.forEach(function(s,n){s.classList.toggle('on',n===on)});jdots.forEach(function(d,n){d.classList.toggle('on',n===on)})}
+  nodes.forEach(function(c,n){c.classList.toggle('lit',i>=n-.02)});
+}
+function onScroll(){
+  var y=window.scrollY,h=html.scrollHeight-innerHeight;
+  bar.style.transform='scaleX('+(h>0?y/h:0)+')';
+  hdr.classList.toggle('hide',y>lastY+4&&y>260&&!menuOpen);
+  if(y<lastY-4)hdr.classList.remove('hide');
+  lastY=y;journey();
+}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){tick=false;onScroll()})}},{passive:true});
+addEventListener('resize',onScroll);
+onScroll();
+
+/* ---------- hero particles ---------- */
+safe(function(){
+  var cv=$('#dots'),ctx=cv.getContext('2d'),W=0,H=0,dots=[],dpr=Math.min(window.devicePixelRatio||1,2),mx=-999,my=-999,vis=true,raf=0,lit=[];
+  function size(){
+    W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    var gap=W<600?26:34;dots=[];
+    for(var y=gap/2;y<H;y+=gap)for(var x=gap/2;x<W;x+=gap)dots.push({ox:x,oy:y,x:x,y:y,vx:0,vy:0,l:0});
+    draw(true);
+  }
+  function draw(still){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<dots.length;i++){
+      var d=dots[i],dx=d.x-mx,dy=d.y-my,dist=Math.sqrt(dx*dx+dy*dy)||1;
+      if(!still){
+        if(dist<130){var f=(1-dist/130)*1.1;d.vx+=dx/dist*f;d.vy+=dy/dist*f}
+        d.vx+=(d.ox-d.x)*.07;d.vy+=(d.oy-d.y)*.07;d.vx*=.82;d.vy*=.82;d.x+=d.vx;d.y+=d.vy;
+        if(d.l>0)d.l-=.012;
+      }
+      var near=Math.max(0,1-dist/170),a=.16+near*.8+Math.max(0,d.l);
+      ctx.fillStyle='rgba(255,214,10,'+Math.min(1,a)+')';
+      ctx.beginPath();ctx.arc(d.x,d.y,1.7+near*3.2+Math.max(0,d.l)*5,0,6.2832);ctx.fill();
+    }
+  }
+  function loop(){if(vis&&!rm){draw(false)}raf=requestAnimationFrame(loop)}
+  var hero=$('.hero');
+  hero.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+  hero.addEventListener('pointerleave',function(){mx=my=-999});
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(hero);
+  setInterval(function(){if(!vis||rm||!dots.length)return;dots[Math.floor(Math.random()*dots.length)].l=1.1},420);
+  addEventListener('resize',size);size();loop();
+},'hero');
+
+/* ---------- door parallax ---------- */
+safe(function(){
+  if(!fine)return;var d=$('#door'),h=$('.hero');
+  h.addEventListener('pointermove',function(e){if(rm)return;var r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;d.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*8)+'deg)'});
+  h.addEventListener('pointerleave',function(){d.style.transform=''});
+},'door');
+
+/* ---------- marquee ---------- */
+safe(function(){
+  var tr=$('#mq'),x=0,last=window.scrollY,vel=0;
+  function loop(){
+    var v=window.scrollY-last;last=window.scrollY;vel+=(v-vel)*.12;
+    if(!rm){x-=.7+Math.abs(vel)*.4;var w=tr.scrollWidth/2;if(-x>=w)x+=w;tr.style.transform='translate3d('+x+'px,0,0) skewX('+Math.max(-10,Math.min(10,-vel*.35))+'deg)'}
+    requestAnimationFrame(loop);
+  }
+  loop();
+},'marquee');
+
+/* ---------- cursor + magnetic ---------- */
+safe(function(){
+  if(!fine)return;
+  var c=$('#cur'),cx=0,cy=0,tx=0,ty=0;
+  addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;c.classList.add('on')},{passive:true});
+  document.addEventListener('mouseleave',function(){c.classList.remove('on')});
+  (function loop(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;c.style.transform='translate3d('+cx+'px,'+cy+'px,0)';requestAnimationFrame(loop)})();
+  document.addEventListener('pointerover',function(e){
+    var t=e.target.closest&&e.target.closest('a,button,summary,input,select,label,[data-cur]');
+    c.classList.toggle('big',!!t);
+    var lbl=t&&t.getAttribute('data-cur');
+    if(lbl)c.setAttribute('data-t',lbl);else c.removeAttribute('data-t');
+  });
+  $$('.mag').forEach(function(el){
+    el.addEventListener('pointermove',function(e){if(rm)return;var r=el.getBoundingClientRect();el.style.transform='translate('+((e.clientX-r.left-r.width/2)*.22)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)'});
+    el.addEventListener('pointerleave',function(){el.style.transform=''});
+  });
+},'cursor');
+
+/* ---------- recognise ---------- */
+safe(function(){
+  var msgs=['Tap what you recognise.','You are not alone.','Many families share this.','You have a strong case to be heard.','This is a pattern. Not bad luck.','Almost all of it. You are the reason we exist.','All six. Your voice matters most.'];
+  var C=2*Math.PI*52;
+  $$('#rcards .rcard').forEach(function(b){b.addEventListener('click',function(){
+    b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
+    var n=$$('#rcards .rcard[aria-pressed=true]').length;
+    $('#rn').textContent=n;$('#rmsg').textContent=msgs[n];$('#ringfg').style.strokeDashoffset=C*(1-n/6);
+  })});
+},'recognise');
+
+/* ---------- finder wizard ---------- */
+var plan=[];
+safe(function(){
+  var Q=[
+    {k:'stage',q:'Where are you in the process?',o:[['notyet','I haven\'t applied yet'],['waiting','I applied and I\'m waiting'],['rejected','I was rejected or ignored'],['appeal','I\'m already appealing']]},
+    {k:'time',q:'How long has it been?',o:[['s','Under 3 months'],['m','3 to 12 months'],['l','More than a year']]},
+    {k:'need',q:'What do you need most right now?',o:[['urgent','A safe place to stay, urgently'],['info','Clear information about my rights'],['complain','To make a complaint'],['people','People who understand']]}
+  ];
+  var ST={notyet:'Write a one-page timeline of your situation with dates. Then submit your application in writing and keep proof that you sent it.',waiting:'Email the office asking for a written update and a named contact. Keep a copy of every message and note the date.',rejected:'Ask for the decision in writing, with the reasons. You usually have a limited time to object, so note the deadline today.',appeal:'Gather your decision letter, your timeline and any proof, and ask a legal aid desk to check your appeal before the deadline.'};
+  var TM={s:'You are still early, which is your advantage. Fix your paperwork now, before delays build up.',m:'Waiting this long is common but not acceptable. Ask in writing for the expected decision date and for the reason for any delay.',l:'After a year, you can escalate: send a formal complaint and ask the ombudsman to look at your case.'};
+  var ND={urgent:['Call the advice line today and say the word "urgent". Ask for an emergency housing review.','If your family is unsafe tonight, call your local emergency number.'],info:['Read the plain-language rights guide, and write down the three rights that apply to you.','Ask the advice line to explain anything in your letters that you cannot follow.'],complain:['Write your complaint in four short parts: what happened, when, what you need, by when.','Send it to the office and to the ombudsman at the same time, and keep both receipts.'],people:['Join the group in your region. Nobody there will ask you to explain yourself twice.','Share your story if you want to. It is always your choice, and you can stay anonymous.']};
+  var T={a:{},i:0},box=$('#wiz');
+  function dots(n){var s='<div class="wsteps" aria-hidden="true">';for(var j=0;j<3;j++)s+='<i class="'+(j<=n?'on':'')+'"></i>';return s+'</div>'}
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(){
+    if(T.i<3){
+      var q=Q[T.i],h=dots(T.i)+'<p class="wq" id="wq">'+q.q+'</p><div class="wopts" role="group" aria-labelledby="wq">';
+      q.o.forEach(function(o){h+='<button class="wopt" data-v="'+o[0]+'">'+esc(o[1])+'</button>'});
+      h+='</div>'+(T.i>0?'<button class="wback" id="wback">← Back</button>':'');
+      box.innerHTML=h;
+      $$('.wopt',box).forEach(function(b){b.addEventListener('click',function(){T.a[q.k]=b.dataset.v;T.i++;render();var f=$('#wq')||$('.wres h3');if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true})}})});
+      var bk=$('#wback');if(bk)bk.addEventListener('click',function(){T.i--;render()});
+    }else{
+      plan=[ST[T.a.stage],TM[T.a.time]].concat(ND[T.a.need]);
+      var head={urgent:'Act today. Here\'s your plan.',info:'Know your rights. Here\'s your plan.',complain:'Make it count. Here\'s your plan.',people:'You\'re not alone. Here\'s your plan.'}[T.a.need];
+      var h='<div class="wres">'+dots(2)+'<h3 tabindex="-1">'+head+'</h3><ol>';
+      plan.forEach(function(p){h+='<li>'+esc(p)+'</li>'});
+      h+='</ol><div class="row"><button class="btn dk" id="wcopy">Copy my plan</button><a class="btn ghost" href="#regions">Find my group</a><button class="btn ghost" id="wreset">Start over</button></div><p class="fine">General information, not legal advice. Placeholder content for the demo.</p></div>';
+      box.innerHTML=h;
+      $('#wcopy').addEventListener('click',function(){var txt='My action plan\n\n'+plan.map(function(p,i){return(i+1)+'. '+p}).join('\n');copy(txt,'Plan copied')});
+      $('#wreset').addEventListener('click',function(){T={a:{},i:0};render()});
+    }
+  }
+  render();
+},'finder');
+
+/* ---------- clipboard ---------- */
+function copy(txt,msg){
+  var done=function(){toast(msg||'Copied')};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback()})}else fallback();
+  function fallback(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove();done()}
+}
+$$('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copy(b.dataset.copy,'Number copied')})});
+
+/* ---------- regions ---------- */
+var R=[
+ {n:'North West',m:210,d:'Sat 18 Jan, 14:00',f:'In person, library'},
+ {n:'North',m:340,d:'Wed 15 Jan, 19:00',f:'Online'},
+ {n:'North East',m:180,d:'Thu 16 Jan, 18:30',f:'In person, community hall'},
+ {n:'West',m:420,d:'Tue 14 Jan, 19:30',f:'Online'},
+ {n:'Central',m:690,d:'Sat 11 Jan, 13:00',f:'In person, town centre'},
+ {n:'East',m:260,d:'Sun 19 Jan, 15:00',f:'In person, community hall'},
+ {n:'South West',m:310,d:'Mon 13 Jan, 19:00',f:'Online'},
+ {n:'South',m:450,d:'Fri 17 Jan, 18:00',f:'In person, library'},
+ {n:'South East',m:230,d:'Sat 25 Jan, 11:00',f:'In person, café'}
+];
+safe(function(){
+  var max=Math.max.apply(null,R.map(function(r){return r.m})),box=$('#tiles'),sel=$('#sr');
+  R.forEach(function(r,i){
+    var b=document.createElement('button');b.className='tile';b.setAttribute('aria-pressed',r.n==='Central');
+    b.innerHTML='<span class="fill" data-h="'+Math.round(r.m/max*86+8)+'"></span><b>'+r.n+'</b><small>'+r.m+' neighbours</small>';
+    b.addEventListener('click',function(){pick(r,b)});box.appendChild(b);
+    var o=document.createElement('option');o.textContent=r.n;sel.appendChild(o);
+  });
+  function pick(r,b){
+    $$('.tile',box).forEach(function(t){t.setAttribute('aria-pressed',t===b)});
+    $('#rname').textContent=r.n;$('#rmem').textContent=r.m+' neighbours';$('#rmeet').textContent=r.d;$('#rfmt').textContent=r.f;$('#rjoin').textContent='Join '+r.n+' →';sel.value=r.n;
+  }
+  var c=R.filter(function(r){return r.n==='Central'})[0];pick(c,$$('.tile',box)[4]);
+},'regions');
+
+/* ---------- stories ---------- */
+safe(function(){
+  var t=$('#track');
+  function by(dir){var c=t.querySelector('.story');t.scrollBy({left:dir*(c.offsetWidth+16),behavior:rm?'auto':'smooth'})}
+  $('#sPrev').addEventListener('click',function(){by(-1)});$('#sNext').addEventListener('click',function(){by(1)});
+  if(!fine)return;
+  var down=false,sx=0,sl=0,moved=0;
+  t.addEventListener('pointerdown',function(e){down=true;sx=e.clientX;sl=t.scrollLeft;moved=0});
+  addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-sx;moved=Math.abs(dx);if(moved>4)t.classList.add('drag');t.scrollLeft=sl-dx});
+  addEventListener('pointerup',function(){down=false;t.classList.remove('drag')});
+},'stories');
+
+/* ---------- news tilt ---------- */
+safe(function(){
+  if(!fine)return;
+  $$('.ncard').forEach(function(c){var i=c.querySelector('.ni');
+    c.addEventListener('pointermove',function(e){if(rm)return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;i.style.transform='rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateZ(0)'});
+    c.addEventListener('pointerleave',function(){i.style.transform=''});
+  });
+},'tilt');
+
+/* ---------- petition ---------- */
+var cur=3214;
+function confetti(){
+  if(rm)return;
+  var cv=$('#conf'),x=cv.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2);
+  cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+  var cols=['#ffd60a','#ffe45c','#0d0d0d','#f4efe4','#ffffff'],P=[];
+  for(var i=0;i<150;i++)P.push({x:innerWidth/2+(Math.random()-.5)*160,y:innerHeight*.62,vx:(Math.random()-.5)*16,vy:-Math.random()*17-5,w:6+Math.random()*8,h:4+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:cols[i%cols.length]});
+  var t0=performance.now();
+  (function f(t){
+    var el=t-t0;x.clearRect(0,0,innerWidth,innerHeight);
+    P.forEach(function(p){p.vy+=.38;p.vx*=.992;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=Math.max(0,1-el/2600);x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});
+    if(el<2700)requestAnimationFrame(f);else x.clearRect(0,0,innerWidth,innerHeight);
+  })(t0);
+}
+function drawCard(name){
+  var c=$('#card'),x=c.getContext('2d'),W=1080,H=1350;
+  x.fillStyle='#0d0d0d';x.fillRect(0,0,W,H);
+  x.fillStyle='#ffd60a';x.fillRect(0,0,W,26);
+  // door
+  function arch(px,py,w,h,col){x.fillStyle=col;x.beginPath();x.moveTo(px,py+h);x.lineTo(px,py+w/2);x.arc(px+w/2,py+w/2,w/2,Math.PI,0);x.lineTo(px+w,py+h);x.closePath();x.fill()}
+  x.fillStyle='rgba(255,214,10,.22)';
+  for(var gy=90;gy<680;gy+=44)for(var gx=72;gx<600;gx+=44){x.beginPath();x.arc(gx,gy+60,3,0,6.2832);x.fill()}
+  arch(640,170,340,520,'#ffd60a');arch(664,194,292,496,'#fff6b8');
+  x.fillStyle='#181818';x.beginPath();x.moveTo(664,690);x.lineTo(664,300);x.quadraticCurveTo(664,196,742,194);x.lineTo(742,640);x.lineTo(664,690);x.closePath();x.fill();
+  x.fillStyle='#ffd60a';x.fillRect(0,690,W,6);
+  // text
+  x.fillStyle='#ffd60a';x.font='800 34px Inter, system-ui, sans-serif';x.fillText('I SIGNED',72,120);
+  x.fillStyle='#f4efe4';x.font='800 118px "Bricolage Grotesque", system-ui, sans-serif';
+  ['A home','shouldn\'t','take years.'].forEach(function(l,i){x.fillText(l,72,880+i*118)});
+  x.fillStyle='#ffd60a';x.font='700 54px "Bricolage Grotesque", system-ui, sans-serif';x.fillText('— '+name,72,1215);
+  x.fillStyle='#f4efe4';x.font='500 32px Inter, system-ui, sans-serif';x.fillText('Add your name · opendoors.example',72,1290);
+}
+safe(function(){
+  var f=$('#sf');
+  function bad(el,on){var p=el.closest('.fld');if(p)p.classList.toggle('bad',on)}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=$('#sn'),m=$('#se'),r=$('#sr'),c=$('#sc'),ok=true;
+    var a=!n.value.trim();bad(n,a);if(a)ok=false;
+    var b=!/^\S+@\S+\.\S+$/.test(m.value.trim());bad(m,b);if(b)ok=false;
+    var d=!r.value;bad(r,d);if(d)ok=false;
+    $('#cerr').style.display=c.checked?'none':'block';if(!c.checked)ok=false;
+    if(!ok){var first=$('.fld.bad input,.fld.bad select',f);if(first)first.focus();return}
+    var first=n.value.trim().split(/\s+/)[0];cur++;
+    $('#sigN').textContent=fmt(cur);$('#heroCount').textContent=fmt(cur);$('#meter').style.width=(cur/5000*100)+'%';
+    $('#dname').textContent=first;$('#dnum').textContent='#'+fmt(cur);
+    $('#signbox').classList.add('signed');drawCard(first);confetti();
+    var link=location.href.split('#')[0];
+    $('#wa').href='https://wa.me/?text='+encodeURIComponent('I just signed the Open Doors appeal. A home shouldn\'t take years. Add your name: '+link);
+    toast('Thank you, '+first+'!');
+  });
+  $('#dl').addEventListener('click',function(){$('#card').toBlob(function(bl){var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='open-doors-signed.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)})});
+  $('#cp').addEventListener('click',function(){copy(location.href.split('#')[0],'Link copied')});
+},'petition');
+
+/* ---------- newsletter ---------- */
+safe(function(){
+  $('#nl').addEventListener('submit',function(e){e.preventDefault();var i=$('input',this);if(!/^\S+@\S+\.\S+$/.test(i.value)){toast('Please enter a valid email');i.focus();return}toast('Subscribed. Thank you! (demo)');i.value=''});
+},'newsletter');
+
+/* ---------- footer wordmark fit ---------- */
+safe(function(){
+  var el=$('#wm');
+  function fit(){el.style.fontSize='100px';var w=el.getBoundingClientRect().width,c=el.parentElement.clientWidth;el.style.fontSize=Math.floor(100*c/w*.995)+'px'}
+  fit();addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);
+},'wordmark');
+
+/* ---------- reduce-motion toggle ---------- */
+$('#rmBtn').addEventListener('click',function(){setRM(!rm,true);onScroll()});
+
+/* ---------- command palette ---------- */
+safe(function(){
+  var dlg=$('#pal'),inp=$('#pin'),list=$('#plist'),idx=0,items=[];
+  var cmds=[
+    ['Go to: The wait','#journey'],['Go to: Do you recognise this?','#recognise'],['Go to: Help finder','#finder'],['Go to: The numbers','#numbers'],['Go to: Find my region','#regions'],['Go to: Stories','#stories'],['Go to: News','#news'],['Sign the appeal','#sign'],['Get help now','#help']
+  ].map(function(c){return{t:c[0],h:'Section',run:function(){go(c[1])}}});
+  cmds.push({t:'Copy page link',h:'Action',run:function(){copy(location.href.split('#')[0],'Link copied')}});
+  cmds.push({t:'Toggle reduce motion',h:'Setting',run:function(){setRM(!rm,true);toast('Reduce motion '+(rm?'on':'off'))}});
+  cmds.push({t:'Back to top',h:'Action',run:function(){window.scrollTo({top:0,behavior:rm?'auto':'smooth'})}});
+  function render(q){
+    q=(q||'').toLowerCase();items=cmds.filter(function(c){return c.t.toLowerCase().indexOf(q)>-1});idx=0;list.innerHTML='';
+    items.forEach(function(c,i){var li=document.createElement('li');li.setAttribute('role','option');li.setAttribute('aria-selected',i===0);li.innerHTML='<span>'+c.t+'</span><small>'+c.h+'</small>';li.addEventListener('click',function(){run(i)});li.addEventListener('mousemove',function(){sel(i)});list.appendChild(li)});
+    if(!items.length)list.innerHTML='<li aria-disabled="true">No results</li>';
+  }
+  function sel(i){idx=i;$$('li',list).forEach(function(l,n){l.setAttribute('aria-selected',n===i)});var el=list.children[i];if(el&&el.scrollIntoView)el.scrollIntoView({block:'nearest'})}
+  function run(i){var c=items[i];if(!c)return;dlg.close();setTimeout(c.run,60)}
+  function open(){if(dlg.open)return;if(dlg.showModal)dlg.showModal();inp.value='';render('');inp.focus()}
+  $('#openPal').addEventListener('click',open);
+  inp.addEventListener('input',function(){render(inp.value)});
+  inp.addEventListener('keydown',function(e){
+    if(e.key==='ArrowDown'){e.preventDefault();sel(Math.min(items.length-1,idx+1))}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel(Math.max(0,idx-1))}
+    else if(e.key==='Enter'){e.preventDefault();run(idx)}
+  });
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  document.addEventListener('keydown',function(e){
+    var tag=(e.target.tagName||'').toLowerCase();
+    if((e.key==='k'||e.key==='K')&&(e.ctrlKey||e.metaKey)){e.preventDefault();open()}
+    else if(e.key==='/'&&tag!=='input'&&tag!=='textarea'&&tag!=='select'){e.preventDefault();open()}
+  });
+},'palette');
+
+})();
+</script>
+</body>
+</html>
